@@ -203,6 +203,7 @@ SQL queries are used to retrieve and analyze examination performance, including:
 
 ```
 └── GUI-Exam-System-DBMS-Project
+    ├── .gitignore
     ├── database
     │   └── online_exam.db
     ├── docs
