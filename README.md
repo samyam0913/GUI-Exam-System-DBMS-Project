@@ -16,7 +16,6 @@ The project demonstrates practical Database Management System (DBMS) concepts, i
 - [SQL Concepts Implemented](#sql-concepts-implemented)
 - [Project Structure](#project-structure)
 - [Installation and Setup](#installation-and-setup)
-- [Screenshots](#screenshots)
 - [Project Report](#project-report)
 - [Contributors](#contributors)
 
