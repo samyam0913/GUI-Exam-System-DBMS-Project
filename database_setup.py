@@ -2,7 +2,7 @@ import sqlite3
 from hashlib import sha256
 
 def get_db_connection():
-    return sqlite3.connect('online_exam.db')
+    return sqlite3.connect('database/online_exam.db')
 
 def hash_password(password):
     return sha256(password.encode()).hexdigest()
