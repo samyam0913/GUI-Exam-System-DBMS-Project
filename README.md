@@ -299,5 +299,5 @@ Tribhuvan University, Nepal
 
 ---
 
-**Project:** GUI-based Examination System – DBMS Project
-**Developed using:** Python, Tkinter, SQLite, and SQL
+**Project:** GUI-based Examination System (DBMS Academic Project)
+**Developed by:** Samyam Giri and Sandip Acharya 
