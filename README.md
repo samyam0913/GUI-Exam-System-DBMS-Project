@@ -201,8 +201,6 @@ SQL queries are used to retrieve and analyze examination performance, including:
 
 ## Project Structure
 
-# Project Structure
-
 ```
 └── GUI-Exam-System-DBMS-Project
     ├── database
